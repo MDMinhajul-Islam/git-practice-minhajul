@@ -23,3 +23,10 @@ This project was created to practice important Git and GitHub concepts.
 - Python
 - Git
 - GitHub
+
+## How to Run
+
+Clone the repository and run:
+
+```bash
+python src/main.py
